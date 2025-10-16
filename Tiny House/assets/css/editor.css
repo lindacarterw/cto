@@ -1,0 +1,17 @@
+:root {
+  --editor-background: #0f172a;
+  --editor-text: #e2e8f0;
+}
+
+body.block-editor-page {
+  background: var(--editor-background);
+}
+
+.block-editor-writing-flow {
+  font-family: 'Inter', system-ui, sans-serif;
+  color: var(--editor-text);
+}
+
+.block-editor-rich-text__editable {
+  line-height: 1.7;
+}

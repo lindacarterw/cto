@@ -1,0 +1,21 @@
+# General
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Node
+node_modules/
+
+# Composer
+vendor/
+
+# Build outputs
+dist/
+build/
+
+# Environment
+.env
+.env.*

@@ -1,0 +1,15 @@
+{
+  "name": "Tiny House Gemini Beta",
+  "short_name": "Tiny House",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "assets/images/pwa-icon.svg",
+      "sizes": "192x192 256x256 512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
